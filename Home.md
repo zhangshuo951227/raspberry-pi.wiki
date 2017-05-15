@@ -7,3 +7,7 @@ Welcome to the raspberry-pi wiki!
 
 
 # dlfldfl speed up
+
+
+* item 1
+* item 2
