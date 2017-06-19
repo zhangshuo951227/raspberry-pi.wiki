@@ -2,3 +2,4 @@ Welcome to the raspberry-pi wiki!
 
 I am ZhangShuo, working for professor Yoo Yeongseok in Incheon National University. This tutorial is following by the https://learn.adafruit.com/series/learn-raspberry-pi which is an old raspbian version, and I revise some information with my newest raspbian. You may need follow the website basically and read my wiki as a tool to adjust your own pi. 
 There are several parts in my wiki.
+How To Make A Screen Capture https://github.com/zhangshuo951227/raspberry-pi/wiki/HOW-TO-MAKE-A-SCREEN-CAPTURE
