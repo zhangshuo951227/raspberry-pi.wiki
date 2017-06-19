@@ -4,4 +4,7 @@ I am ZhangShuo, working for professor Yoo Yeongseok in Incheon National Universi
 There are several parts in my wiki.
 
 How To Make A Screen Capture https://github.com/zhangshuo951227/raspberry-pi/wiki/HOW-TO-MAKE-A-SCREEN-CAPTURE
+
 How To Set for the First Time https://github.com/zhangshuo951227/raspberry-pi/wiki/How-to-set-for-the-first-time
+
+Installing VNC https://github.com/zhangshuo951227/raspberry-pi/wiki/Installing-VNC
