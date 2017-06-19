@@ -14,3 +14,5 @@ Test Adding An Image https://github.com/zhangshuo951227/raspberry-pi/wiki/test-a
 Using An VNC Client https://github.com/zhangshuo951227/raspberry-pi/wiki/Using-a-VNC-Client
 
 Using Rufus 2.12 to Burn Your Rasp Image into SD Card https://github.com/zhangshuo951227/raspberry-pi/wiki/using-rufus-2.12-to-burn-your-rasp-image-into-SD-card
+
+Using the Whole SD Card https://github.com/zhangshuo951227/raspberry-pi/wiki/Using-the-Whole-SD-Card
